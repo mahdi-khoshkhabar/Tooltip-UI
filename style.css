@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Vazirmatn", sans-serif;
+    line-height: 1.8;
+    color: #1f2937;
+    background-color: #f8fafc;
+}
+
+.navbar {
+    background-color: #0f766e;
+    padding: 14px 24px;
+    display: flex;
+    /* لوگو و منو کنار هم قرار می‌گیرند */
+    justify-content: space-between;
+    /* لوگو یک طرف، منو طرف دیگر */
+    align-items: center;
+    flex-wrap: wrap;
+    /* در صفحه کوچک، منو به خط بعد می‌رود */
+    gap: 10px;
+    position: sticky;
+    /* منو هنگام اسکرول بالای صفحه می‌ماند */
+    top: 0;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    /* حذف نقطه‌های کنار لیست */
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+/* تغییر رنگ وقتی ماوس روی لینک می‌رود */
+.nav-links a:hover {
+    background-color: #115e59;
+}
+
+/* ---------- بخش اصلی (Hero) ---------- */
+.hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px 24px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 34px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+.hero img {
+    flex: 1;
+    width: 100%;
+    max-width: 440px;
+    height: 280px;
+    object-fit: cover;
+    /* عکس بدون کشیدگی قاب را پر می‌کند */
+    border-radius: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #0f766e;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #115e59;
+}
+
+/* ---------- بخش‌های صفحه ---------- */
+.section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+.section h2 {
+    font-size: 26px;
+    margin-bottom: 16px;
+    color: #0f766e;
+}
+
+/* ---------- کارت‌های خدمات ---------- */
+.cards {
+    display: flex;
+    gap: 16px;
+}
+
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #4b5563;
+    font-size: 15px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: #1f2937;
+    color: #d1d5db;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* ---------- حالت موبایل (عرض کمتر از 700 پیکسل) ---------- */
+@media (max-width: 700px) {
+
+    .hero,
+    .cards {
+        flex-direction: column;
+        /* عناصر زیر هم قرار می‌گیرند */
+    }
+
+    .hero {
+        padding: 28px 20px;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero img {
+        max-width: 100%;
+        height: 200px;
+    }
+
+    .nav-links a {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
