@@ -116,11 +116,16 @@ body {
 
 .section h2 {
     font-size: 26px;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
     color: #0f766e;
 }
 
-/* ---------- کارت‌های خدمات ---------- */
+.section-intro {
+    color: #4b5563;
+    margin-bottom: 24px;
+}
+
+/* ---------- کارت‌ها ---------- */
 .cards {
     display: flex;
     gap: 16px;
